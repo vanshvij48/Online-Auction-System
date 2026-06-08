@@ -1,0 +1,23 @@
+<web-app>
+
+<servlet>
+    <servlet-name>AuctionServlet</servlet-name>
+    <servlet-class>servlet.AuctionServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AuctionServlet</servlet-name>
+    <url-pattern>/auction</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>BidServlet</servlet-name>
+    <servlet-class>servlet.BidServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>BidServlet</servlet-name>
+    <url-pattern>/bid</url-pattern>
+</servlet-mapping>
+
+</web-app>
